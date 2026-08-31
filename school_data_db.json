@@ -1,0 +1,1042 @@
+{
+  "students": [
+    {
+      "id": "est-0",
+      "name": "Mateo Carvajal",
+      "grade": "1ro Año de Básica - Paralelo A",
+      "email": "mateo.carvajal@colegio.edu.ec",
+      "parentName": "Andrés Carvajal",
+      "parentEmail": "acarvajalparedes@gmail.com",
+      "parentPhone": "+593 99 123 4567",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "MAT001"
+    },
+    {
+      "id": "est-1",
+      "name": "Santiago Rojas",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "santiago.rojas@colegio.edu.ec",
+      "parentName": "Andrés Rojas Silva",
+      "parentEmail": "santiago.rojas.parent@gmail.com",
+      "parentPhone": "+593 98 421 2345",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "SAN921"
+    },
+    {
+      "id": "est-2",
+      "name": "Camila Ortiz",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "camila.ortiz@colegio.edu.ec",
+      "parentName": "Patricia Paredes Carvajal",
+      "parentEmail": "acarvajalparedes@gmail.com",
+      "parentPhone": "+593 99 783 9102",
+      "needsSpecialAttention": true,
+      "specialNeedsDetail": "Dislexia de tipo fonológica. Requiere adaptaciones de texto, fuentes de alta legibilidad, evaluaciones orales de refuerzo y apoyo en lectura guiada.",
+      "accommodations": [
+        "Uso de tipografía adaptada (OpenDyslexic) y espaciado doble en material impreso.",
+        "Sustitución parcial de exámenes escritos extensos por evaluaciones orales.",
+        "Disposición de tiempo adicional (30%) en tareas y exámenes formativos.",
+        "Apoyo docente y uso de grabadoras para resúmenes de clase."
+      ],
+      "photoUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "CAM783",
+      "milestones": [
+        {
+          "id": "m-1",
+          "title": "Lectura comprensiva de texto corto (200 pal/min con apoyo)",
+          "completed": true,
+          "dateCompleted": "2026-04-12"
+        },
+        {
+          "id": "m-2",
+          "title": "Completar evaluación trimestral oral de Lengua sin frustración",
+          "completed": true,
+          "dateCompleted": "2026-05-18"
+        },
+        {
+          "id": "m-3",
+          "title": "Redactar un ensayo corto usando el corrector ortográfico adaptativo",
+          "completed": false
+        },
+        {
+          "id": "m-4",
+          "title": "Presentación grupal oral autónoma utilizando esquemas visuales",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "est-3",
+      "name": "Mateo Fernández",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "mateo.fernandez@colegio.edu.ec",
+      "parentName": "Verónica Fernández López",
+      "parentEmail": "v.fernandez@gmail.com",
+      "parentPhone": "+593 98 123 4567",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "MAT123"
+    },
+    {
+      "id": "est-4",
+      "name": "Valentina Gómez",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "valentina.gomez@colegio.edu.ec",
+      "parentName": "Diana Gómez Franco",
+      "parentEmail": "diana.g@hotmail.com",
+      "parentPhone": "+593 96 456 7890",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "VAL456"
+    },
+    {
+      "id": "est-5",
+      "name": "Sebastián Mendoza",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "sebastian.mendoza@colegio.edu.ec",
+      "parentName": "Roberto Mendoza Flores",
+      "parentEmail": "roberto.mendoza@corp.com",
+      "parentPhone": "+593 97 890 1234",
+      "needsSpecialAttention": true,
+      "specialNeedsDetail": "TDAH (Trastorno por Déficit de Atención e Hiperactividad) de subtipo combinado. Requiere pausas activas breves, ubicación estratégica en la primera fila, y fragmentación de tareas largas en pasos modulares.",
+      "accommodations": [
+        "Pausas activas de 3 minutos cada 25 minutos de trabajo sostenido.",
+        "Asignación de roles de responsabilidad (ej. repartir material) para canalizar energía.",
+        "Ubicación en primera fila libre de distracciones directas (ventanas, pasillos).",
+        "Fragmentación de proyectos y exámenes en folios de entrega sucesivos."
+      ],
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "SEB890",
+      "milestones": [
+        {
+          "id": "m-5",
+          "title": "Mantener foco durante bloques enteros de 25 min (Método Pomodoro)",
+          "completed": true,
+          "dateCompleted": "2026-05-10"
+        },
+        {
+          "id": "m-6",
+          "title": "Organizar la libreta de notas diaria de forma autónoma durante 1 semana",
+          "completed": true,
+          "dateCompleted": "2026-06-02"
+        },
+        {
+          "id": "m-7",
+          "title": "Entregar proyecto de Ciencias Naturales dividido en 3 entregables",
+          "completed": false
+        },
+        {
+          "id": "m-8",
+          "title": "Participación propositiva respetando turnos en debates grupales",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "est-6",
+      "name": "Sofía Castro",
+      "grade": "10mo Año de Básica - Paralelo A",
+      "email": "sofia.castro@colegio.edu.ec",
+      "parentName": "Gabriela Castro",
+      "parentEmail": "gaby.castro@gmail.com",
+      "parentPhone": "+593 99 555 4321",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "SOF555"
+    },
+    {
+      "id": "est-8",
+      "name": "Bruno Alejandro Valarezo",
+      "grade": "4to Año de Básica - Paralelo A",
+      "email": "bruno.valarezo@colegio.edu.ec",
+      "parentName": "Alejandro Valarezo Ruiz",
+      "parentEmail": "a.valarezo@yahoo.com",
+      "parentPhone": "+593 99 333 4444",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "BRU333"
+    },
+    {
+      "id": "est-9",
+      "name": "Daniela Estefanía Chango",
+      "grade": "6to Año de Básica - Paralelo A",
+      "email": "daniela.chango@colegio.edu.ec",
+      "parentName": "Estefanía Chango Soria",
+      "parentEmail": "e.chango@outlook.com",
+      "parentPhone": "+593 99 555 6666",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "DAN555"
+    },
+    {
+      "id": "est-10",
+      "name": "Ángel Gabriel Cisneros",
+      "grade": "7mo Año de Básica - Paralelo A",
+      "email": "angel.cisneros@colegio.edu.ec",
+      "parentName": "Gabriel Cisneros Silva",
+      "parentEmail": "g.cisneros@gmail.com",
+      "parentPhone": "+593 99 777 8888",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "ANG777"
+    },
+    {
+      "id": "est-11",
+      "name": "Kevin Sebastián Noboa",
+      "grade": "3ero de Bachillerato - Paralelo A",
+      "email": "kevin.noboa@colegio.edu.ec",
+      "parentName": "Sebastián Noboa Lasso",
+      "parentEmail": "s.noboa@gmail.com",
+      "parentPhone": "+593 99 999 0000",
+      "needsSpecialAttention": false,
+      "photoUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&q=80&w=120",
+      "accessCode": "KEV999"
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "att-1",
+      "studentId": "est-1",
+      "date": "2026-06-15",
+      "status": "atraso",
+      "minutesLate": 15,
+      "justification": "Tráfico pesado por lluvia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-15T07:15:00Z"
+    },
+    {
+      "id": "att-2",
+      "studentId": "est-1",
+      "date": "2026-06-16",
+      "status": "atraso",
+      "minutesLate": 20,
+      "justification": "Se quedó dormido",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-16T07:20:00Z"
+    },
+    {
+      "id": "att-3",
+      "studentId": "est-1",
+      "date": "2026-06-17",
+      "status": "falta",
+      "justification": "Cita médica odontológica",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-17T07:05:00Z"
+    },
+    {
+      "id": "att-4",
+      "studentId": "est-1",
+      "date": "2026-06-18",
+      "status": "atraso",
+      "minutesLate": 8,
+      "justification": "Inconvenientes con el bus escolar",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T07:08:00Z"
+    },
+    {
+      "id": "att-5",
+      "studentId": "est-2",
+      "date": "2026-06-15",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-15T07:00:00Z"
+    },
+    {
+      "id": "att-6",
+      "studentId": "est-2",
+      "date": "2026-06-16",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-16T06:58:00Z"
+    },
+    {
+      "id": "att-7",
+      "studentId": "est-2",
+      "date": "2026-06-17",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-17T07:01:00Z"
+    },
+    {
+      "id": "att-8",
+      "studentId": "est-2",
+      "date": "2026-06-18",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T06:55:00Z"
+    },
+    {
+      "id": "att-9",
+      "studentId": "est-3",
+      "date": "2026-06-18",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T07:00:00Z"
+    },
+    {
+      "id": "att-10",
+      "studentId": "est-4",
+      "date": "2026-06-18",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T07:01:00Z"
+    },
+    {
+      "id": "att-11",
+      "studentId": "est-5",
+      "date": "2026-06-18",
+      "status": "asistencia",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T07:00:00Z"
+    },
+    {
+      "id": "att-12",
+      "studentId": "est-6",
+      "date": "2026-06-18",
+      "status": "falta",
+      "justification": "Fiebre alta persistente",
+      "author": "MSc. Andrés Carvajal",
+      "timestamp": "2026-06-18T07:05:00Z"
+    }
+  ],
+  "grades": [],
+  "progressLogs": [
+    {
+      "id": "log-1",
+      "studentId": "est-2",
+      "date": "2026-06-15",
+      "subject": "Lengua y Literatura",
+      "score": 8,
+      "participation": "Alta",
+      "comment": "Camila se desenvolvió de manera notable en la lectura guiada oral usando la tipografía adaptada en su libreta escolar.",
+      "flaggedForParent": true,
+      "timestamp": "2026-06-15T10:30:00Z"
+    },
+    {
+      "id": "log-2",
+      "studentId": "est-1",
+      "date": "2026-06-15",
+      "subject": "Matemáticas",
+      "score": 5,
+      "participation": "Baja",
+      "comment": "Santiago ingresó bastante tarde (15 min) y se lo notaba distraído durante la resolución del taller de ecuaciones cuadráticas.",
+      "flaggedForParent": true,
+      "timestamp": "2026-06-15T09:15:00Z"
+    },
+    {
+      "id": "log-3",
+      "studentId": "est-5",
+      "date": "2026-06-16",
+      "subject": "Ciencias Naturales",
+      "score": 9,
+      "participation": "Alta",
+      "comment": "Sebastián completó con éxito el modelo de la célula tras realizar dos pausas activas breves en el aula.",
+      "flaggedForParent": false,
+      "timestamp": "2026-06-16T11:45:00Z"
+    },
+    {
+      "id": "log-4",
+      "studentId": "est-4",
+      "date": "2026-06-17",
+      "subject": "Inglés",
+      "score": 9,
+      "participation": "Alta",
+      "comment": "Excelente progreso en conversación informal, demostrando soltura y vocabulario amplio.",
+      "flaggedForParent": false,
+      "timestamp": "2026-06-17T11:00:00Z"
+    },
+    {
+      "id": "log-5",
+      "studentId": "est-2",
+      "date": "2026-06-17",
+      "subject": "Matemáticas",
+      "score": 8,
+      "participation": "Media",
+      "comment": "Se estructuró de manera gráfica el problema de fracciones logrando excelente entendimiento y resolución por parte de Camila.",
+      "flaggedForParent": false,
+      "timestamp": "2026-06-17T09:30:00Z"
+    }
+  ],
+  "allNotifications": [
+    {
+      "id": "not-1",
+      "studentId": "est-1",
+      "type": "atraso",
+      "title": "Atraso Registrado",
+      "body": "Su representado, Santiago Rojas, ingresó a la institución con 15 minutos de atraso el día de hoy (MSc. Andrés Carvajal).",
+      "sentAt": "2026-06-15T07:16:00Z",
+      "read": true,
+      "emailSent": true,
+      "parentEmail": "santiago.rojas.parent@gmail.com"
+    },
+    {
+      "id": "not-2",
+      "studentId": "est-1",
+      "type": "falta",
+      "title": "Falta Injustificada",
+      "body": "Se ha registrado una inasistencia para Santiago Rojas correspondiente al día de hoy, miércoles 17 de junio.",
+      "sentAt": "2026-06-17T07:10:00Z",
+      "read": false,
+      "emailSent": true,
+      "parentEmail": "santiago.rojas.parent@gmail.com"
+    },
+    {
+      "id": "not-3",
+      "studentId": "est-2",
+      "type": "nee",
+      "title": "Progreso NEE - Reporte Diario",
+      "body": "Camila ha completado con éxito la meta formativa de Lengua y Literatura con un puntaje diario de 8/10 y alta participación activa.",
+      "sentAt": "2026-06-15T10:35:00Z",
+      "read": true,
+      "emailSent": true,
+      "parentEmail": "acarvajalparedes@gmail.com"
+    }
+  ],
+  "credentials": [
+    {
+      "courseName": "1ro Año de Básica - Paralelo A",
+      "tutorName": "Lic. Mariela Garcés",
+      "passcode": "Docente1B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "2do Año de Básica - Paralelo A",
+      "tutorName": "MSc. Mayra Tituaña",
+      "passcode": "Docente2B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "3ro Año de Básica - Paralelo A",
+      "tutorName": "Lic. Patricia Martinez",
+      "passcode": "Docente3B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "4to Año de Básica - Paralelo A",
+      "tutorName": "Lic. Tatiana Cabezas",
+      "passcode": "Docente4B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "5to Año de Básica - Paralelo A",
+      "tutorName": "Prof. Alicia Bolaños",
+      "passcode": "Docente5B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "6to Año de Básica - Paralelo A",
+      "tutorName": "MSc. Juan Vargas",
+      "passcode": "Docente6B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "7mo Año de Básica - Paralelo A",
+      "tutorName": "MSc. Rosa Ortíz",
+      "passcode": "Docente7B#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "8vo Año de Básica - Paralelo A",
+      "tutorName": "MSc. Reinaldo Rosado",
+      "passcode": "Docente8A#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "9no Año de Básica - Paralelo A",
+      "tutorName": "MSc. Andrés R. Carvajal P.",
+      "passcode": "Andy220667#12",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "10mo Año de Básica - Paralelo A",
+      "tutorName": "MSc. Gloria Vasquez",
+      "passcode": "Docente10A#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "10mo Año de Básica-Paralelo A",
+      "tutorName": "MSc. Gloria Vasquez",
+      "passcode": "Docente10A#2026",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "1ero de Bachillerato - Paralelo A",
+      "tutorName": "Lic. Mónica Nuñez",
+      "passcode": "Docente1B#Bach",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "2do de Bachillerato - Paralelo A",
+      "tutorName": "Ing. Diana Pineda",
+      "passcode": "Docente2B#Bach",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    },
+    {
+      "courseName": "3ero de Bachillerato - Paralelo A",
+      "tutorName": "Lic. Diego Lapuerta",
+      "passcode": "Docente3B#Bach",
+      "updatedAt": "2026-08-30T23:32:34.634Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-0",
+      "name": "1ro Año de Básica - Paralelo A",
+      "tutorDocente": "Lic. Mariela Garcés",
+      "room": "Aula 100",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-1",
+      "name": "2do Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Mayra Tituaña",
+      "room": "Aula 101",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-2",
+      "name": "3ro Año de Básica - Paralelo A",
+      "tutorDocente": "Lic. Patricia Martinez",
+      "room": "Aula 102",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-3",
+      "name": "4to Año de Básica - Paralelo A",
+      "tutorDocente": "Lic. Tatiana Cabezas",
+      "room": "Aula 103",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-4",
+      "name": "5to Año de Básica - Paralelo A",
+      "tutorDocente": "Prof. Alicia Bolaños",
+      "room": "Aula 104",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-5",
+      "name": "6to Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Juan Vargas",
+      "room": "Aula 105",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-6",
+      "name": "7mo Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Rosa Ortíz",
+      "room": "Aula 106",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-7",
+      "name": "8vo Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Reinaldo Rosado",
+      "room": "Aula 201",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-8",
+      "name": "9no Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Andrés R. Carvajal P.",
+      "room": "Aula 202",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-9",
+      "name": "10mo Año de Básica - Paralelo A",
+      "tutorDocente": "MSc. Gloria Vasquez",
+      "room": "Aula 12",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-10",
+      "name": "1ero de Bachillerato - Paralelo A",
+      "tutorDocente": "Lic. Mónica Nuñez",
+      "room": "Aula B1",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-11",
+      "name": "2do de Bachillerato - Paralelo A",
+      "tutorDocente": "Ing. Diana Pineda",
+      "room": "Aula B2",
+      "session": "Matutina"
+    },
+    {
+      "id": "c-12",
+      "name": "3ero de Bachillerato - Paralelo A",
+      "tutorDocente": "Lic. Diego Lapuerta",
+      "room": "Aula B3",
+      "session": "Matutina"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "doc-0",
+      "name": "Lic. Mariela Garcés",
+      "email": "mariela.garces@educacion.gob.ec",
+      "phone": "+593 997074695",
+      "specialty": "Preparatoria",
+      "assignedCourses": [
+        "1ro Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-1",
+      "name": "MSc. Andrés R. Carvajal P.",
+      "email": "andres.carvajal@educacion.gob.ec",
+      "phone": "+593 99 4548368",
+      "specialty": "Matemáticas",
+      "assignedCourses": [
+        "9no Año de Básica - Paralelo A",
+        "8vo Año de Básica - Paralelo A",
+        "3ero de Bachillerato - Paralelo A",
+        "10mo Año de Básica-Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-2",
+      "name": "Ing. Diana Pineda",
+      "email": "diana.pineda@educacion.gob.ec",
+      "phone": "+593 99 155 9357",
+      "specialty": "Lengua y Literatura",
+      "assignedCourses": [
+        "2do de Bachillerato - Paralelo A",
+        "3ero de Bachillerato - Paralelo A",
+        "10mo Año de Básica-Paralelo A",
+        "1ero de Bachillerato - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-3",
+      "name": "Lic. Regina Vaca",
+      "email": "regina.vaca@educacion.gob.ec",
+      "phone": "+593 99 305 6192",
+      "specialty": "Ciencias Naturales",
+      "assignedCourses": [
+        "9no Año de Básica - Paralelo A",
+        "10mo Año de Básica-Paralelo A",
+        "1ero de Bachillerato - Paralelo A",
+        "2do de Bachillerato - Paralelo A",
+        "3ero de Bachillerato - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-4",
+      "name": "Lic. Diego Lapuerta",
+      "email": "diego.lapuerta@educacion.ec",
+      "phone": "+593 98 702 7210",
+      "specialty": "Inglés",
+      "assignedCourses": [
+        "3ero de Bachillerato - Paralelo A",
+        "2do Año de Básica - Paralelo A",
+        "3ro Año de Básica - Paralelo A",
+        "4to Año de Básica - Paralelo A",
+        "8vo Año de Básica - Paralelo A",
+        "9no Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-5",
+      "name": "MSc. Mayra Tituaña",
+      "email": "mayra.tituana@educacion.gob.ec",
+      "phone": "+593 96 885 2079",
+      "specialty": "Educación Elemental (2do)",
+      "assignedCourses": [
+        "2do Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-6",
+      "name": "Lic. Patricia Martinez",
+      "email": "zulma.martinez@educacion.gob.ec",
+      "phone": "+593 98 303 2944",
+      "specialty": "Educación Elemental (3ro)",
+      "assignedCourses": [
+        "3ro Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-7",
+      "name": "Lic. Tatiana Cabezas",
+      "email": "lucia.cabezas@educacion.gob.ec",
+      "phone": "+593 98 391 3431",
+      "specialty": "Educación Elemental (4to)",
+      "assignedCourses": [
+        "4to Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-8",
+      "name": "Prof. Alicia Bolaños",
+      "email": "alicia.bolanos@educacion.gob.ec",
+      "phone": "+593 99 504 5961",
+      "specialty": "Educación Media (5to)",
+      "assignedCourses": [
+        "5to Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-9",
+      "name": "MSc. Juan Vargas",
+      "email": "juan.vargasc@educacion.gob.ec",
+      "phone": "+593 98 114 2185",
+      "specialty": "Educación Media (6to)",
+      "assignedCourses": [
+        "6to Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-10",
+      "name": "MSc. Rosa Ortíz",
+      "email": "rosa.ortiza@educacion.gob.ec",
+      "phone": "+593 99 479 1275",
+      "specialty": "Educación Media (7mo)",
+      "assignedCourses": [
+        "7mo Año de Básica - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-11",
+      "name": "MSc. Reinaldo Rosado",
+      "email": "reinaldo.rosado@educacion.gob.ec",
+      "phone": "+593 99 821 7806",
+      "specialty": "Educación Física",
+      "assignedCourses": [
+        "8vo Año de Básica - Paralelo A",
+        "2do Año de Básica - Paralelo A",
+        "4to Año de Básica - Paralelo A",
+        "6to Año de Básica - Paralelo A",
+        "3ro Año de Básica - Paralelo A",
+        "5to Año de Básica - Paralelo A",
+        "7mo Año de Básica - Paralelo A",
+        "9no Año de Básica - Paralelo A",
+        "1ero de Bachillerato - Paralelo A",
+        "2do de Bachillerato - Paralelo A",
+        "3ero de Bachillerato - Paralelo A",
+        "10mo Año de Básica-Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-12",
+      "name": "Lic. Esperanza Delgado",
+      "email": "esperanzan.delgado@educacion.gob.ec",
+      "phone": "+593 98 435 9343",
+      "specialty": "Emprendimiento y Gestión",
+      "assignedCourses": [
+        "3ero de Bachillerato - Paralelo A",
+        "2do de Bachillerato - Paralelo A",
+        "1ero de Bachillerato - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-13",
+      "name": "Lic. Mónica Nuñez",
+      "email": "monicaf.nunez@educacion.gob.ec",
+      "phone": "+593 98 443 6839",
+      "specialty": "Inglés",
+      "assignedCourses": [
+        "1ero de Bachillerato - Paralelo A",
+        "8vo Año de Básica - Paralelo A",
+        "10mo Año de Básica-Paralelo A",
+        "5to Año de Básica - Paralelo A",
+        "6to Año de Básica - Paralelo A",
+        "7mo Año de Básica - Paralelo A",
+        "9no Año de Básica - Paralelo A",
+        "2do de Bachillerato - Paralelo A"
+      ],
+      "status": "Activo"
+    },
+    {
+      "id": "doc-1788121456506",
+      "name": "MSc. Javier Lima",
+      "email": "jhon.lima@educacion.gob.ec",
+      "phone": "+593 99 119 9944",
+      "specialty": "Física",
+      "status": "Activo",
+      "assignedCourses": [
+        "8vo Año de Básica - Paralelo A",
+        "1ero de Bachillerato - Paralelo A",
+        "2do de Bachillerato - Paralelo A",
+        "3ero de Bachillerato - Paralelo A"
+      ]
+    },
+    {
+      "id": "doc-1788121576662",
+      "name": "MSc. Gloria Vasquez",
+      "email": "gloriae.vasquez@educacion.gob.ec",
+      "phone": "+593 98 902 5760",
+      "specialty": "Estudios Sociales",
+      "status": "Activo",
+      "assignedCourses": [
+        "10mo Año de Básica-Paralelo A",
+        "1ero de Bachillerato - Paralelo A",
+        "8vo Año de Básica - Paralelo A",
+        "9no Año de Básica - Paralelo A",
+        "2do de Bachillerato - Paralelo A",
+        "3ero de Bachillerato - Paralelo A"
+      ]
+    },
+    {
+      "id": "doc-1788121787257",
+      "name": "MSc. Marcelo Delgado",
+      "email": "juanm.delgado@educacion.gob.ec",
+      "phone": "+593 99 893 8240",
+      "specialty": "Educación Cultural y Artística",
+      "status": "Activo",
+      "assignedCourses": [
+        "3ro Año de Básica - Paralelo A",
+        "4to Año de Básica - Paralelo A",
+        "5to Año de Básica - Paralelo A",
+        "6to Año de Básica - Paralelo A",
+        "7mo Año de Básica - Paralelo A",
+        "8vo Año de Básica - Paralelo A",
+        "9no Año de Básica - Paralelo A",
+        "1ero de Bachillerato - Paralelo A",
+        "10mo Año de Básica-Paralelo A",
+        "2do de Bachillerato - Paralelo A"
+      ]
+    }
+  ],
+  "gradeSubjectTeachers": {
+    "1ro Año de Básica - Paralelo A - Identidad y Autonomía": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Convivencia": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Descubrimiento y Comprensión del Medio Natural y Cultural": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Relaciones Lógico-Matemáticas": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Comprensión y Expresión Oral y Escrita": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Educación Cultural y Artística": "Lic. Anita Suárez",
+    "1ro Año de Básica - Paralelo A - Educación Física": "Lic. Pedro Caza",
+    "1ro Año de Básica - Paralelo A - Inglés": "Lic. Esperanza Delgado",
+    "1ro Año de Básica - Paralelo A - Proyectos Escolares": "Lic. Anita Suárez",
+    "2do Año de Básica - Paralelo A - Matemáticas": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Lengua y Literatura": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Ciencias Naturales": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Estudios Sociales": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "2do Año de Básica - Paralelo A - Inglés": "Lic. Diego Lapuerta",
+    "3ro Año de Básica - Paralelo A - Matemáticas": "Lic. Patricia Martinez",
+    "3ro Año de Básica - Paralelo A - Lengua y Literatura": "Lic. Patricia Martinez",
+    "3ro Año de Básica - Paralelo A - Ciencias Naturales": "Lic. Patricia Martinez",
+    "3ro Año de Básica - Paralelo A - Estudios Sociales": "Lic. Patricia Martinez",
+    "3ro Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "3ro Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "3ro Año de Básica - Paralelo A - Inglés": "Lic. Diego Lapuerta",
+    "4to Año de Básica - Paralelo A - Matemáticas": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Lengua y Literatura": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Ciencias Naturales": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Estudios Sociales": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Educación Cultural y Artística": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "4to Año de Básica - Paralelo A - Inglés": "Lic. Diego Lapuerta",
+    "5to Año de Básica - Paralelo A - Matemáticas": "Prof. Alicia Bolaños",
+    "5to Año de Básica - Paralelo A - Lengua y Literatura": "Prof. Alicia Bolaños",
+    "5to Año de Básica - Paralelo A - Ciencias Naturales": "Prof. Alicia Bolaños",
+    "5to Año de Básica - Paralelo A - Estudios Sociales": "Prof. Alicia Bolaños",
+    "5to Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "5to Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "5to Año de Básica - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "6to Año de Básica - Paralelo A - Matemáticas": "MSc. Juan Vargas",
+    "6to Año de Básica - Paralelo A - Lengua y Literatura": "MSc. Juan Vargas",
+    "6to Año de Básica - Paralelo A - Ciencias Naturales": "MSc. Juan Vargas",
+    "6to Año de Básica - Paralelo A - Estudios Sociales": "MSc. Juan Vargas",
+    "6to Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "6to Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "6to Año de Básica - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "7mo Año de Básica - Paralelo A - Matemáticas": "MSc. Rosa Ortíz",
+    "7mo Año de Básica - Paralelo A - Lengua y Literatura": "MSc. Rosa Ortíz",
+    "7mo Año de Básica - Paralelo A - Ciencias Naturales": "MSc. Rosa Ortíz",
+    "7mo Año de Básica - Paralelo A - Estudios Sociales": "MSc. Rosa Ortíz",
+    "7mo Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "7mo Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "7mo Año de Básica - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "10mo Año de Básica - Paralelo A - Matemáticas": "Ing. Diana Pineda",
+    "10mo Año de Básica - Paralelo A - Ciencias Naturales": "Lic. Regina Vaca",
+    "10mo Año de Básica - Paralelo A - Lengua y Literatura": "MSc. Andrés Carvajal",
+    "10mo Año de Básica - Paralelo A - Estudios Sociales": "Lic. Diego Lapuerta",
+    "10mo Año de Básica - Paralelo A - Inglés": "Lic. Esperanza Delgado",
+    "10mo Año de Básica - Paralelo A - Educación Física": "Lic. Pedro Caza",
+    "3er Año Básica-Paralelo A - Matemáticas": "Lic. Patricia Martinez",
+    "3er Año Básica-Paralelo A - Lengua y Literatura": "Lic. Patricia Martinez",
+    "3er Año Básica-Paralelo A - Ciencias Naturales": "Lic. Patricia Martinez",
+    "3er Año Básica-Paralelo A - Estudios Sociales": "Lic. Patricia Martinez",
+    "3er Año Básica-Paralelo A - Educación Cultural y Artística": "Lic. Patricia Martinez",
+    "3er Año Básica-Paralelo A - Educación Física": "Lic. Pedro Caza",
+    "3er Año Básica-Paralelo A - Inglés": "Lic. Esperanza Delgado",
+    "2do Año de Básica - Paralelo A - Animación a la Lectura": "MSc. Mayra Tituaña",
+    "2do Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "MSc. Mayra Tituaña",
+    "3ro Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "Lic. Patricia Martinez",
+    "3ro Año de Básica - Paralelo A - Animación a la Lectura": "Lic. Patricia Martinez",
+    "4to Año de Básica - Paralelo A - Animación a la Lectura": "Lic. Tatiana Cabezas",
+    "4to Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "Lic. Tatiana Cabezas",
+    "5to Año de Básica - Paralelo A - Animación a la Lectura": "Prof. Alicia Bolaños",
+    "5to Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "Prof. Alicia Bolaños",
+    "6to Año de Básica - Paralelo A - Animación a la Lectura": "MSc. Juan Vargas",
+    "6to Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "MSc. Juan Vargas",
+    "7mo Año de Básica - Paralelo A - Animación a la Lectura": "MSc. Rosa Ortíz",
+    "7mo Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "MSc. Rosa Ortíz",
+    "8vo Año de Básica - Paralelo A - Matemáticas": "MSc. Andrés R. Carvajal P.",
+    "8vo Año de Básica - Paralelo A - Lengua y Literatura": "Lic. Diego Lapuerta",
+    "8vo Año de Básica - Paralelo A - Ciencias Naturales": "Lic. Regina Vaca",
+    "8vo Año de Básica - Paralelo A - Estudios Sociales": "MSc. Gloria Vasquez",
+    "8vo Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "8vo Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "8vo Año de Básica - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "8vo Año de Básica - Paralelo A - Orientación Vocacional": "MSc. Reinaldo Rosado",
+    "8vo Año de Básica - Paralelo A - Animación a la Lectura": "MSc. Gloria Vasquez",
+    "8vo Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "MSc. Reinaldo Rosado",
+    "9no Año de Básica - Paralelo A - Matemáticas": "MSc. Andrés R. Carvajal P.",
+    "9no Año de Básica - Paralelo A - Lengua y Literatura": "Lic. Diego Lapuerta",
+    "9no Año de Básica - Paralelo A - Ciencias Naturales": "Lic. Regina Vaca",
+    "9no Año de Básica - Paralelo A - Estudios Sociales": "MSc. Gloria Vasquez",
+    "9no Año de Básica - Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "9no Año de Básica - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "9no Año de Básica - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "9no Año de Básica - Paralelo A - Orientación Vocacional": "MSc. Andrés R. Carvajal P.",
+    "9no Año de Básica - Paralelo A - Animación a la Lectura": "MSc. Gloria Vasquez",
+    "9no Año de Básica - Paralelo A - Acompañamiento Integral en el Aula": "MSc. Andrés R. Carvajal P.",
+    "10mo Año de Básica-Paralelo A - Matemáticas": "Ing. Diana Pineda",
+    "10mo Año de Básica-Paralelo A - Lengua y Literatura": "Ing. Diana Pineda",
+    "10mo Año de Básica-Paralelo A - Ciencias Naturales": "Lic. Regina Vaca",
+    "10mo Año de Básica-Paralelo A - Estudios Sociales": "MSc. Gloria Vasquez",
+    "10mo Año de Básica-Paralelo A - Educación Cultural y Artística": "MSc. Marcelo Delgado",
+    "10mo Año de Básica-Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "10mo Año de Básica-Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "10mo Año de Básica-Paralelo A - Orientación Vocacional": "MSc. Gloria Vasquez",
+    "10mo Año de Básica-Paralelo A - Animación a la Lectura": "Ing. Diana Pineda",
+    "10mo Año de Básica-Paralelo A - Acompañamiento Integral en el Aula": "MSc. Gloria Vasquez",
+    "1ero de Bachillerato - Paralelo A - Matemáticas": "MSc. Javier Lima",
+    "1ero de Bachillerato - Paralelo A - Lengua y Literatura": "Ing. Diana Pineda",
+    "1ero de Bachillerato - Paralelo A - Física": "MSc. Javier Lima",
+    "1ero de Bachillerato - Paralelo A - Química": "Lic. Regina Vaca",
+    "1ero de Bachillerato - Paralelo A - Biología": "Lic. Regina Vaca",
+    "1ero de Bachillerato - Paralelo A - Historia": "MSc. Gloria Vasquez",
+    "1ero de Bachillerato - Paralelo A - Educación para la Ciudadanía": "Lic. Esperanza Delgado",
+    "1ero de Bachillerato - Paralelo A - Filosofía": "Lic. Esperanza Delgado",
+    "1ero de Bachillerato - Paralelo A - Emprendimiento y Gestión": "Lic. Esperanza Delgado",
+    "1ero de Bachillerato - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "1ero de Bachillerato - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "1ero de Bachillerato - Paralelo A - Acompañamiento Integral en el Aula": "Lic. Mónica Nuñez",
+    "2do de Bachillerato - Paralelo A - Matemáticas": "MSc. Javier Lima",
+    "2do de Bachillerato - Paralelo A - Física": "MSc. Javier Lima",
+    "2do de Bachillerato - Paralelo A - Lengua y Literatura": "Ing. Diana Pineda",
+    "2do de Bachillerato - Paralelo A - Química": "Lic. Regina Vaca",
+    "2do de Bachillerato - Paralelo A - Biología": "Lic. Regina Vaca",
+    "2do de Bachillerato - Paralelo A - Historia": "MSc. Gloria Vasquez",
+    "2do de Bachillerato - Paralelo A - Filosofía": "Lic. Esperanza Delgado",
+    "2do de Bachillerato - Paralelo A - Emprendimiento y Gestión": "Lic. Esperanza Delgado",
+    "2do de Bachillerato - Paralelo A - Inglés": "Lic. Mónica Nuñez",
+    "2do de Bachillerato - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "2do de Bachillerato - Paralelo A - Acompañamiento Integral en el Aula": "Ing. Diana Pineda",
+    "3ero de Bachillerato - Paralelo A - Matemáticas": "MSc. Javier Lima",
+    "3ero de Bachillerato - Paralelo A - Física": "MSc. Javier Lima",
+    "3ero de Bachillerato - Paralelo A - Lengua y Literatura": "Ing. Diana Pineda",
+    "3ero de Bachillerato - Paralelo A - Química": "Lic. Regina Vaca",
+    "3ero de Bachillerato - Paralelo A - Biología": "Lic. Regina Vaca",
+    "3ero de Bachillerato - Paralelo A - Historia": "MSc. Gloria Vasquez",
+    "3ero de Bachillerato - Paralelo A - Educación para la Ciudadanía": "Lic. Esperanza Delgado",
+    "3ero de Bachillerato - Paralelo A - Emprendimiento y Gestión": "Lic. Esperanza Delgado",
+    "3ero de Bachillerato - Paralelo A - Inglés": "Lic. Diego Lapuerta",
+    "3ero de Bachillerato - Paralelo A - Educación Física": "MSc. Reinaldo Rosado",
+    "3ero de Bachillerato - Paralelo A - Acompañamiento Integral en el Aula": "Lic. Diego Lapuerta"
+  },
+  "levelSubjects": {
+    "Preparatoria": [
+      "Identidad y Autonomía",
+      "Convivencia",
+      "Descubrimiento y Comprensión del Medio Natural y Cultural",
+      "Relaciones Lógico-Matemáticas",
+      "Comprensión y Expresión Oral y Escrita",
+      "Educación Cultural y Artística",
+      "Educación Física",
+      "Inglés",
+      "Proyectos Escolares",
+      "Acompañamiento Integral en el Aula",
+      "Animación a la Lectura"
+    ],
+    "Elemental": [
+      "Matemáticas",
+      "Lengua y Literatura",
+      "Ciencias Naturales",
+      "Estudios Sociales",
+      "Educación Cultural y Artística",
+      "Educación Física",
+      "Inglés",
+      "Animación a la Lectura",
+      "Acompañamiento Integral en el Aula",
+      "Cívica"
+    ],
+    "Media": [
+      "Matemáticas",
+      "Lengua y Literatura",
+      "Ciencias Naturales",
+      "Estudios Sociales",
+      "Educación Cultural y Artística",
+      "Educación Física",
+      "Inglés",
+      "Animación a la Lectura",
+      "Acompañamiento Integral en el Aula",
+      "Cívica"
+    ],
+    "Superior": [
+      "Matemáticas",
+      "Lengua y Literatura",
+      "Ciencias Naturales",
+      "Estudios Sociales",
+      "Educación Cultural y Artística",
+      "Educación Física",
+      "Inglés",
+      "Computación",
+      "Orientación Vocacional",
+      "Animación a la Lectura",
+      "Acompañamiento Integral en el Aula",
+      "Cívica"
+    ],
+    "Bachillerato": [
+      "Matemáticas",
+      "Lengua y Literatura",
+      "Física",
+      "Química",
+      "Biología",
+      "Historia",
+      "Educación para la Ciudadanía",
+      "Filosofía",
+      "Emprendimiento y Gestión",
+      "Inglés",
+      "Educación Física",
+      "Orientación Vocacional",
+      "Animación a la Lectura",
+      "Acompañamiento Integral en el Aula",
+      "Cívica"
+    ]
+  },
+  "customLogo": "",
+  "platformAccessConfig": {
+    "isOpen": true,
+    "mode": "scheduled",
+    "startDate": "2026-08-01T07:00",
+    "endDate": "2026-11-30T23:59",
+    "announcementTitle": "AVISO OFICIAL: CRONOGRAMA DE APERTURA Y CIERRE DE LA PLATAFORMA",
+    "announcementBody": "«Estimada Comunidad Educativa de la Unidad Educativa \"Atahualpa\": Se informa que el acceso para el registro, edición de calificaciones trimestrales, gestión docente y seguimiento estudiantil, se encuentra regulado bajo el cronograma establecido por el Creador de ésta Plataforma Institucional.»",
+    "closedReason": "La plataforma se encuentra temporalmente CERRADA para el ingreso general. El acceso estará habilitado exclusivamente dentro de las fechas programadas o cuando el Administrador otorgue la debida apertura oficial.",
+    "creatorName": "MSc. Andrés R. Carvajal P.",
+    "creatorRole": "Implementación de la Plataforma y Administrador",
+    "lastUpdated": "2026-08-21T07:00:00Z"
+  }
+}

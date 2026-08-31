@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix: Portal de Gestión Estudiantil",
+  "description": "Plataforma integral de gestión escolar para el análisis de asistencia y atrasos, registro de calificaciones trimestrales, portal docente, seguimiento de necesidades educativas especiales (NEE), y simulador de aplicación móvil para padres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
